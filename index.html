@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ESPCA-CYPMH School Site</title>
+<meta name="description" content="São Paulo School of Advanced Science on Children and Young People Mental Health. 5 to 15 November 2027, State of São Paulo, Brazil. Call for applications.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+/* Same system as lens.fm.usp.br: dark teal hero with a live canvas, white paper, 2px ink rules, section name in a left column, grotesk for structure and serif for reading. */
+:root{--paper:#FFFFFF;--paper-2:#F1F4F5;--ink:#0E1417;--ink-2:#4A565C;--ink-3:#69767C;--rule:#D5DCDF;--rule-ink:#0E1417;--link:#0B5868;--teal:#0E4F5E;--amber:#D08F1F;--deep:#05222A;
+--sans:"Schibsted Grotesk","Helvetica Neue",Arial,sans-serif;--serif:"Source Serif 4",Georgia,"Times New Roman",serif;--gut:clamp(20px,4.5vw,64px);--gap:clamp(18px,2.4vw,36px);--top-h:68px}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--paper:#0B1316;--paper-2:#132025;--ink:#E5ECEE;--ink-2:#A3B2B8;--ink-3:#788990;--rule:#24343B;--rule-ink:#E5ECEE;--link:#8CCFDD;--teal:#8CCFDD}}
+:root[data-theme="dark"]{color-scheme:dark;--paper:#0B1316;--paper-2:#132025;--ink:#E5ECEE;--ink-2:#A3B2B8;--ink-3:#788990;--rule:#24343B;--rule-ink:#E5ECEE;--link:#8CCFDD;--teal:#8CCFDD}
+*,*::before,*::after{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 18px/1.6 var(--serif);-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}h1,h2,h3,h4{margin:0;font-family:var(--sans);font-weight:700;line-height:1.15;letter-spacing:-.01em}
+p,ul,ol,dl,dd,figure{margin:0}ul,ol{padding:0;list-style:none}a{color:var(--link);text-decoration-thickness:1px;text-underline-offset:.2em}
+:focus-visible{outline:2px solid var(--amber);outline-offset:3px}
+.frame{max-width:1280px;margin-inline:auto;padding-inline:var(--gut)}
+.sec{padding-top:clamp(72px,9vw,128px);scroll-margin-top:calc(var(--top-h) + 26px - clamp(72px,9vw,128px))}
+.sec-in{border-top:2px solid var(--rule-ink);padding-top:18px;display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);column-gap:var(--gap)}
+.sec-t{font:700 21px/1.2 var(--sans);padding-bottom:22px}.sec-b{min-width:0}
+.stmt{font:400 clamp(30px,3.6vw,50px)/1.12 var(--serif);letter-spacing:-.014em;max-width:20em;text-wrap:balance;margin-bottom:clamp(30px,4vw,52px)}
+.lead{font:400 clamp(19px,1.6vw,22px)/1.5 var(--serif);color:var(--ink-2);max-width:36em}
+.meta{font:500 14.5px/1.5 var(--sans);color:var(--ink-2)}.sub-t{font:700 19px/1.25 var(--sans);margin:clamp(44px,5.5vw,72px) 0 8px}
+.band{position:relative;margin-top:clamp(72px,9vw,128px);color:#fff;background:#05222A;overflow:hidden}
+.band>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.band::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,34,42,.94) 0%,rgba(5,34,42,.8) 48%,rgba(5,34,42,.5) 100%)}
+.band .frame{position:relative;z-index:2;padding-block:clamp(72px,10vw,150px)}
+.band .k{font:600 15px/1.4 var(--sans);color:rgba(255,255,255,.7);margin-bottom:14px}
+.band .big{font:400 clamp(30px,3.8vw,54px)/1.1 var(--serif);letter-spacing:-.014em;max-width:17em;text-wrap:balance}
+.band .s{font:400 19px/1.5 var(--serif);color:rgba(255,255,255,.82);max-width:32em;margin-top:18px}
+.band.flush{margin-top:0}
+@media (max-width:900px){.sec-in{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:fixed;inset:0 0 auto 0;z-index:50;color:#fff;border-bottom:1px solid transparent;transition:background-color .25s,color .25s,border-color .25s}
+.top .frame{display:flex;align-items:center;gap:clamp(16px,2.6vw,36px);height:var(--top-h)}
+.brand{display:flex;align-items:center;gap:11px;color:inherit;text-decoration:none;font:700 19px/1 var(--sans);letter-spacing:.01em}
+.brand svg{width:30px;height:30px;flex:none}
+.brand small{font:500 13px/1 var(--sans);opacity:.68;padding-left:11px;border-left:1px solid;border-color:color-mix(in srgb,currentColor 35%,transparent)}
+nav.main{margin-left:auto;display:flex;gap:clamp(14px,1.8vw,26px)}
+nav.main a{font:500 15px/1 var(--sans);color:inherit;text-decoration:none;padding:7px 0;border-bottom:1px solid transparent}
+nav.main a:hover{border-bottom-color:currentColor}
+.top .go{font:600 15px/1 var(--sans);color:inherit;text-decoration:none;border:1px solid currentColor;padding:10px 16px}
+.top.solid{background:var(--paper);color:var(--ink);border-bottom-color:var(--rule)}
+@media (max-width:980px){nav.main{display:none}.top .go{margin-left:auto}}
+@media (max-width:520px){.brand small{display:none}}
+</style>
+<header class="top" id="topbar">
+  <div class="frame">
+    <a class="brand" href="#top" aria-label="ESPCA-CYPMH, back to top">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 12 C 26 12, 30 30, 54 32" opacity=".9"/><path d="M4 22 C 24 22, 30 31, 54 32" opacity=".6"/><path d="M4 32 L 54 32" opacity=".9"/><path d="M4 42 C 24 42, 30 33, 54 32" opacity=".6"/><path d="M4 52 C 26 52, 30 34, 54 32" opacity=".9"/></g><circle cx="55" cy="32" r="4.2" fill="#D08F1F"/></svg>
+      ESPCA-CYPMH <small>CISM · FMUSP</small>
+    </a>
+    <nav class="main" aria-label="Sections">
+      <a href="#about">About</a><a href="#tracks">Tracks</a><a href="#program">Program</a><a href="#faculty">Faculty</a><a href="#who">Who comes</a><a href="#funding">Funding</a><a href="#faq">FAQ</a>
+    </nav>
+    <a class="go" href="#apply">Apply</a>
+  </div>
+</header>
+
+<style>
+.hero{position:relative;overflow:hidden;color:#fff;background:radial-gradient(90% 70% at 12% 88%,#0D4653 0%,rgba(13,70,83,0) 70%),radial-gradient(70% 60% at 92% 10%,#0A3A45 0%,rgba(10,58,69,0) 70%),#05222A}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hero-in{position:relative;z-index:2;padding-top:calc(var(--top-h) + clamp(36px,7vh,88px));padding-bottom:250px}
+@media (min-width:760px){.hero-in>*{max-width:58%}}
+.hero-name{font:500 15px/1.45 var(--sans);color:rgba(255,255,255,.78);margin-bottom:22px}
+.hero-name span{display:block;color:rgba(255,255,255,.55)}
+.hero h1{font:700 clamp(38px,5.6vw,84px)/.98 var(--sans);letter-spacing:-.028em;text-wrap:balance;max-width:11em}
+.hero-sub{font:400 clamp(18px,1.55vw,22px)/1.5 var(--serif);color:rgba(255,255,255,.82);margin-top:22px;max-width:33em}
+.hero-facts{display:flex;flex-wrap:wrap;gap:10px 44px;margin-top:30px;padding-top:16px;border-top:1px solid rgba(255,255,255,.22);max-width:46em;font:500 15px/1.4 var(--sans)}
+.hero-facts span{display:block;color:rgba(255,255,255,.55);font-size:13px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;margin-top:30px;font:600 16px/1 var(--sans)}
+.hero-cta .solid{background:#fff;color:#05222A;text-decoration:none;padding:15px 22px}
+.hero-cta .txt{color:rgba(255,255,255,.85);text-underline-offset:5px}
+@media (max-width:759px){.hero-in{padding-bottom:240px}}
+</style>
+<main id="top">
+<div class="hero">
+  <canvas id="hero-cv" aria-hidden="true"></canvas>
+  <div class="frame hero-in">
+    <p class="hero-name">São Paulo School of Advanced Science<span>CISM · University of São Paulo · Child Mind Institute · UniMAX</span></p>
+    <h1>Children and Young People Mental Health</h1>
+    <p class="hero-sub">Advanced data analysis for applied research. Ten days, in person, for about 100 early-career researchers from around the world, working in small groups on real cohort data.</p>
+    <div class="hero-facts">
+      <div><span>When</span>5 to 15 November 2027</div>
+      <div><span>Where</span>State of São Paulo, Brazil</div>
+      <div><span>Language</span>English</div>
+      <div><span>Cost</span>Travel and living costs funded</div>
+    </div>
+    <div class="hero-cta"><a class="solid" href="#apply">Apply to the School</a><a class="txt" href="#funding">What FAPESP covers</a></div>
+  </div>
+</div>
+
+<style>
+.about-cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px var(--gap)}
+.about-cols .big{font-size:21px;line-height:1.5}.about-cols p+p{margin-top:1em}
+@media (max-width:760px){.about-cols{grid-template-columns:1fr}}
+.ph{margin-top:clamp(34px,4.5vw,56px)}.ph img{width:100%;aspect-ratio:16/8;object-fit:cover}
+.ph figcaption{font:500 13px/1.4 var(--sans);color:var(--ink-3);margin-top:8px}
+.steps{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:22px var(--gap);margin-top:8px;counter-reset:s}
+.steps li{counter-increment:s;border-top:2px solid var(--teal);padding-top:10px;font:600 16px/1.3 var(--sans)}
+.steps li::before{content:counter(s,decimal-leading-zero);display:block;font:500 13px/1 var(--sans);color:var(--ink-3);margin-bottom:8px}
+@media (max-width:1000px){.steps{grid-template-columns:repeat(3,minmax(0,1fr))}}@media (max-width:520px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<style>
+.partners{background:#fff;color:#0E1417;border-bottom:1px solid #D5DCDF}
+.partners .frame{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:28px var(--gap);padding-block:34px 38px}
+.partners h2{font:600 13.5px/1.3 var(--sans);color:#69767C;margin-bottom:18px}
+.partners .lg{display:flex;flex-wrap:wrap;align-items:center;gap:22px 32px}
+.partners img{width:auto}.partners .cism{height:56px}.partners .fmusp{height:72px}.partners .cmi{height:52px}.partners .fapesp{height:30px}
+.partners .wm{font:700 30px/1 var(--sans);letter-spacing:-.02em;color:#0E1417}.partners .wm.snf{font-size:21px;letter-spacing:-.01em;max-width:9em;line-height:1.1}
+@media (max-width:900px){.partners .frame{grid-template-columns:1fr}.partners .cism{height:52px}.partners .fmusp{height:66px}.partners .cmi{height:50px}}
+</style>
+<div class="partners"><div class="frame">
+  <div><h2>Organized by</h2><div class="lg"><img class="cism" src="logo-cism.png" alt="CISM, Centro de Pesquisa e Inovação em Saúde Mental"><img class="fmusp" src="logo-fmusp.png" alt="Faculdade de Medicina da Universidade de São Paulo"><img class="cmi" src="logo-cmi.png" alt="Child Mind Institute"><span class="wm">UniMAX</span></div></div>
+  <div><h2>Funded by</h2><div class="lg"><img class="fapesp" src="logo-fapesp.png" alt="FAPESP"><span class="wm snf">Stavros Niarchos Foundation</span></div></div>
+</div></div>
+
+<div class="band flush">
+  <img src="students.jpg" width="1440" height="780" alt="">
+  <div class="frame"><p class="k">About</p><p class="big">From a public health problem to a fundable research proposal, in ten days.</p></div>
+</div>
+<section class="sec" id="about" style="padding-top:clamp(48px,6vw,80px)"><div class="frame"><div class="sec-in">
+  <h2 class="sec-t">About</h2>
+  <div class="sec-b">
+    <div class="about-cols">
+      <p class="big">Most mental health conditions begin before age 25. The data to study how they emerge now exist: long-running cohorts, genomics, brain imaging, digital measures. What is scarce is people trained to put them together and ask questions that matter to health systems.</p>
+      <div>
+        <p>This School trains them. Twelve faculty teach it, half based abroad. Mornings are for lectures and methods seminars. Afternoons belong to ten fixed groups of about ten people, mixed by country, discipline and career stage.</p>
+        <p>Each group picks a question, tests it on real data, takes criticism from other groups, policy makers and a youth committee, and presents a full proposal to an international panel on the last day. After the School, the CISM data science center follows each project at 6, 12 and 24 months.</p>
+      </div>
+    </div>
+    <h3 class="sub-t">How a project grows</h3>
+    <ol class="steps"><li>Public health challenge</li><li>Scientific question</li><li>Dataset</li><li>Analytic strategy</li><li>Integration across disciplines</li><li>Translational proposal</li></ol>
+  </div>
+</div></div></section>
+
+<style>
+.lines{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px var(--gap)}
+.line{border-top:1px solid var(--rule);padding-top:16px}
+.line .k{font:600 14px/1.3 var(--sans);color:var(--teal);margin-bottom:8px}
+.line h3{font:600 21px/1.22 var(--sans);margin-bottom:10px}.line p{font-size:17px;line-height:1.55;color:var(--ink-2)}
+@media (max-width:640px){.lines{grid-template-columns:1fr;gap:30px}}
+</style>
+<section class="sec" id="tracks"><div class="frame"><div class="sec-in">
+  <h2 class="sec-t">Tracks</h2>
+  <div class="sec-b">
+    <p class="stmt">Five scientific tracks, each taught by a pair of faculty.</p>
+    <div class="lines">
+      <div class="line"><p class="k">Track 1</p><h3>Psychiatric epidemiology</h3><p>Population study design, measurement validity, multiple informants, social determinants and service use.</p></div>
+      <div class="line"><p class="k">Track 2</p><h3>Longitudinal and developmental modeling</h3><p>Trajectories of risk, persistence, remission and resilience. Growth curves, latent classes, transitions, missing data.</p></div>
+      <div class="line"><p class="k">Track 3</p><h3>Genetics and multi-omics</h3><p>Polygenic scores, ancestry diversity, gene-environment interplay, transcriptomics and epigenomics.</p></div>
+      <div class="line"><p class="k">Track 4</p><h3>Neuroimaging</h3><p>Brain development, connectivity, harmonization across scanners, open and reproducible pipelines.</p></div>
+      <div class="line"><p class="k">Track 5</p><h3>Predictive models and data science</h3><p>Prognostic models, validation, calibration, interpretability, fairness and clinical usefulness.</p></div>
+      <div class="line"><p class="k">Across all tracks</p><h3>Five themes run through every day</h3><p>Implementation and public policy. Ethics and data governance. Diversity, equity and population validity. Open science and reproducibility. Youth engagement.</p></div>
+    </div>
+  </div>
+</div></div></section>
+
+<style>
+.rows>div{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,6fr);gap:6px var(--gap);padding:15px 0 16px;border-top:1px solid var(--rule)}
+.rows>div:last-child{border-bottom:1px solid var(--rule)}
+.rows dt{font:600 18px/1.35 var(--sans)}.rows dt small{display:block;font:500 13.5px/1.4 var(--sans);color:var(--ink-3);margin-top:2px}
+.rows dd{font-size:17px;line-height:1.5;color:var(--ink-2)}
+@media (max-width:600px){.rows>div{grid-template-columns:1fr}}
+.wp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px var(--gap)}
+.wp li{border-top:2px solid var(--teal);padding-top:12px;font-size:15.5px;line-height:1.5;color:var(--ink-2)}
+.wp b{display:block;font:600 16px/1.3 var(--sans);color:var(--ink);margin-bottom:6px}
+@media (max-width:760px){.wp{grid-template-columns:1fr}}
+</style>
+<div class="band">
+  <img src="laptops.jpg" width="1440" height="780" alt="">
+  <div class="frame"><p class="k">Data</p><p class="big">You train on real cohort data, prepared before you arrive.</p></div>
+</div>
+<section class="sec" id="data" style="padding-top:clamp(48px,6vw,80px)"><div class="frame"><div class="sec-in">
+  <h2 class="sec-t">Data</h2>
+  <div class="sec-b">
+    <dl class="rows">
+      <div><dt>Brazilian High-Risk Cohort (BHRC)</dt><dd>The main training platform. 15 years of follow-up over four main waves, with clinical, social, cognitive, educational, genetic, multi-omic and brain imaging measures on the same young people.</dd></div>
+      <div><dt>National survey of youth mental health</dt><dd>Brazil's new nationwide epidemiological study, presented by the team running it.</dd></div>
+      <div><dt>CISM Data Science and Analysis Center</dt><dd>Secure workspaces, open analysis pipelines and the staff who support your project after the School.</dd></div>
+      <div><dt>Pre-School package</dt><dd>Orientation document, readings by track, software setup, an introduction to the cohort and a short remote preparatory module.</dd></div>
+    </dl>
+    <h3 class="sub-t">What each group delivers</h3>
+    <ul class="wp">
+      <li><b>A refined question</b>Clear, feasible and matched to the data available.</li>
+      <li><b>A one-page executive summary</b>Rationale, aim, design and expected impact.</li>
+      <li><b>A preliminary analysis plan</b>Outcomes, exposures, covariates and statistical strategy.</li>
+      <li><b>A proof of concept</b>An exploratory analysis or simulation that shows the idea can work.</li>
+      <li><b>A translational matrix</b>What the result would change in prevention, care or policy.</li>
+      <li><b>A continuation plan and a final talk</b>Toward a paper, a preregistration or a grant application.</li>
+    </ul>
+  </div>
+</div></div></section>
+
+<style>
+.days>div{display:grid;grid-template-columns:70px minmax(0,3fr) minmax(0,5fr);gap:6px var(--gap);padding:15px 0 16px;border-top:1px solid var(--rule);align-items:baseline}
+.days>div:last-child{border-bottom:1px solid var(--rule)}
+.days .n{font:600 14px/1.4 var(--sans);color:var(--teal);font-variant-numeric:tabular-nums}
+.days dt{font:600 18px/1.3 var(--sans)}.days dd{font-size:16.5px;line-height:1.5;color:var(--ink-2)}
+@media (max-width:760px){.days>div{grid-template-columns:1fr;gap:2px}}
+</style>
+<section class="sec" id="program"><div class="frame"><div class="sec-in">
+  <h2 class="sec-t">Program</h2>
+  <div class="sec-b">
+    <p class="stmt">Ten working days. Keynote at nine, group lab after lunch, peer review until half past six.</p>
+    <dl class="days">
+      <div><span class="n">Day 01</span><dt>Opening and the national challenge</dt><dd>Keynote on youth mental health as a scientific and public health priority. What the Brazilian health system needs from science. FAPESP funding for young researchers. Groups meet and pitch.</dd></div>
+      <div><span class="n">Day 02</span><dt>From health needs to research questions</dt><dd>Brazilian data infrastructures. Lab 1: framing the question. First feedback round with policy makers. Poster gallery I.</dd></div>
+      <div><span class="n">Day 03</span><dt>Epidemiology, measurement and design</dt><dd>Keynote and methods seminar. Lab 2: phenotypes, exposures and outcomes. Peer review in pairs of groups. Poster gallery II.</dd></div>
+      <div><span class="n">Day 04</span><dt>Longitudinal modeling and trajectories</dt><dd>Mixed models, growth curves, latent classes. Lab 3: longitudinal design. Methods clinic. Keynote on statistical innovation.</dd></div>
+      <div><span class="n">Day 05</span><dt>Genetics, multi-omics and equity</dt><dd>Psychiatric genomics and multi-omic integration. Lab 4: biological integration. Rotation across tracks. Ethics and equity debate.</dd></div>
+      <div><span class="n">Day 06</span><dt>Neuroimaging and open science</dt><dd>Developmental neuroimaging, pipelines and reproducibility. Lab 5: multimodal integration. Open science clinic. Posters.</dd></div>
+      <div><span class="n">Day 07</span><dt>Prediction, data science and prevention</dt><dd>Risk stratification, machine learning and validation. Lab 6: analysis plan and proof of concept. Mentor rounds with the youth committee.</dd></div>
+      <div><span class="n">Day 08</span><dt>Integration and implementation</dt><dd>Technical visit to CISM and its data infrastructure. The São Paulo research ecosystem. Policy lab II. Translational matrix workshop.</dd></div>
+      <div><span class="n">Day 09</span><dt>Writing the final proposal</dt><dd>From a School project to a fundable proposal. Two writing sprints. Mock presentations with feedback from peers, mentors and young people.</dd></div>
+      <div><span class="n">Day 10</span><dt>Final symposium</dt><dd>Every group presents to the evaluation panel. Awards. Post-School follow-up plan. Closing.</dd></div>
+    </dl>
+    <p class="meta" style="margin-top:16px">The School runs from 5 to 15 November 2027. The calendar date of each working day will be posted here once confirmed.</p>
+  </div>
+</div></div></section>
+
+<style>
+.assoc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px var(--gap)}
+.assoc h3{font:600 14px/1.3 var(--sans);color:var(--teal);padding-bottom:10px}
+.assoc li{border-top:1px solid var(--rule);padding:12px 0 14px}
+.assoc b{display:block;font:600 17px/1.3 var(--sans)}.assoc .a{display:block;font-size:15px;line-height:1.45;color:var(--ink-2);margin-top:3px}
+@media (max-width:1000px){.assoc{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (max-width:560px){.assoc{grid-template-columns:1fr}}
+.people{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 var(--gap)}
+.people li{display:grid;grid-template-columns:76px minmax(0,1fr);gap:18px;border-top:1px solid var(--rule);padding:20px 0 24px}
+.people .av{width:76px;height:76px;border-radius:50%;background:var(--paper-2);box-shadow:0 0 0 1px var(--rule);display:grid;place-items:center;font:600 20px/1 var(--sans);color:var(--ink-3);letter-spacing:.02em;background-size:cover;background-position:center}
+.people .tr{font:600 13.5px/1.3 var(--sans);color:var(--teal);margin-bottom:5px}
+.people b{display:block;font:600 19px/1.25 var(--sans)}.people .a{display:block;font:500 14.5px/1.4 var(--sans);color:var(--ink-2);margin-top:3px}
+.people .bio{font-size:16px;line-height:1.5;color:var(--ink-2);margin-top:9px}
+@media (max-width:820px){.people{grid-template-columns:1fr}}
+.comm{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px var(--gap)}
+.comm li{border-top:1px solid var(--rule);padding:9px 0;font:500 16px/1.4 var(--sans)}.comm li span{color:var(--ink-2);font-weight:400}
+@media (max-width:640px){.comm{grid-template-columns:1fr}}
+</style>
+<div class="band">
+  <img src="auditorium.jpg" width="1440" height="780" alt="">
+  <div class="frame"><p class="k">Faculty</p><p class="big">Twelve faculty. Six based abroad, six tied to Brazilian cohorts and data.</p><p class="s">Each pair lectures, runs the methods seminar for its track and mentors the group labs through the final symposium.</p></div>
+</div>
+<section class="sec" id="faculty" style="padding-top:clamp(48px,6vw,80px)"><div class="frame"><div class="sec-in">
+  <h2 class="sec-t">Faculty</h2>
+  <div class="sec-b">
+    <ul class="people">
+      <li><span class="av" aria-hidden="true">KM</span><div><p class="tr">Psychiatric epidemiology</p><b>Kathleen Ries Merikangas</b><span class="a">Child Mind Institute, USA</span><p class="bio">A leading figure in psychiatric and genetic epidemiology, formerly senior investigator at the US National Institute of Mental Health. She has led large international studies on the prevalence, course and risk factors of mental disorders in children, adolescents and adults.</p></div></li>
+      <li><span class="av" aria-hidden="true">JM</span><div><p class="tr">Psychiatric epidemiology</p><b>Joseph Murray</b><span class="a">Federal University of Pelotas, Brazil</span><p class="bio">Works on violence, early adversity and mental health across the life course, with long experience in the Pelotas birth cohorts and other population studies in low and middle-income countries.</p></div></li>
+      <li><span class="av" aria-hidden="true">AM</span><div><p class="tr">Longitudinal modeling</p><b>Aja Louise Murray</b><span class="a">University of Edinburgh, UK</span><p class="bio">Reader in psychology. Combines developmental theory, psychometrics and longitudinal analysis to study trajectories of ADHD and internalizing problems from childhood to adolescence.</p></div></li>
+      <li><span class="av" aria-hidden="true">HC</span><div><p class="tr">Longitudinal modeling</p><b>Hugo Cogo-Moreira</b><span class="a">Østfold University College, Norway</span><p class="bio">Psychometrician and applied biostatistician trained at UNIFESP. Works on structural equation modeling, latent variables and the measurement of mental health over time.</p></div></li>
+      <li><span class="av" aria-hidden="true">JS</span><div><p class="tr">Genetics and multi-omics</p><b>Jordan Smoller</b><span class="a">Harvard Medical School and Massachusetts General Hospital, USA</span><p class="bio">Professor of psychiatry and of epidemiology, and director of the Psychiatric and Neurodevelopmental Genetics Unit at MGH. A central contributor to the Psychiatric Genomics Consortium and to large-scale genomic epidemiology.</p></div></li>
+      <li><span class="av" aria-hidden="true">SB</span><div><p class="tr">Genetics and multi-omics</p><b>Sintia Belangero</b><span class="a">Federal University of São Paulo, Brazil</span><p class="bio">Associate professor and head of the psychiatric genetics group at UNIFESP. Leads the genetics and biorepository work of the BHRC, spanning genomics, epigenetics and transcriptomics.</p></div></li>
+      <li><span class="av" aria-hidden="true">PM</span><div><p class="tr">Neuroimaging</p><b>Pedro Morgado</b><span class="a">University of Minho, Portugal</span><p class="bio">Psychiatrist, associate professor at the School of Medicine and researcher at the Life and Health Sciences Research Institute (ICVS). Studies the brain mechanisms of mental disorders, cognition and emotion regulation.</p></div></li>
+      <li><span class="av" aria-hidden="true">NS</span><div><p class="tr">Neuroimaging</p><b>Nuno Sousa</b><span class="a">UniMAX and UniFAJ, Brazil</span><p class="bio">Physician and neuroscientist known for his research on the effects of stress on the human brain, with more than 500 papers. Rector of UniMAX and UniFAJ since 2025.</p></div></li>
+      <li><span class="av" aria-hidden="true">RR</span><div><p class="tr">Predictive models and data science</p><b>Richard Riley</b><span class="a">University of Birmingham, UK</span><p class="bio">Professor of biostatistics. A reference in prognosis research, clinical prediction models and individual participant data meta-analysis, and a contributor to the TRIPOD and PROGRESS guidance.</p></div></li>
+      <li><span class="av" aria-hidden="true">CK</span><div><p class="tr">Predictive models and data science</p><b>Christian Kieling</b><span class="a">Federal University of Rio Grande do Sul, Brazil</span><p class="bio">Professor of child and adolescent psychiatry. Leads the IDEA project on identifying depression early in adolescence, across cohorts in several countries.</p></div></li>
+      <li><span class="av" aria-hidden="true">MW</span><div><p class="tr">Keynote: policy and implementation</p><b>Milton L. Wainberg</b><span class="a">Columbia University, USA</span><p class="bio">Professor of clinical psychiatry at Columbia University and the New York State Psychiatric Institute. Works on implementation science and global mental health, with long-standing programs in Brazil and Mozambique.</p></div></li>
+      <li><span class="av" aria-hidden="true">MW</span><div><p class="tr">Keynote: statistical innovation</p><b>Melanie M. Wall</b><span class="a">Columbia University, USA</span><p class="bio">Professor of biostatistics in psychiatry at Columbia University. Develops latent variable and longitudinal methods for mental health research.</p></div></li>
+    </ul>
+    <p class="meta" style="margin-top:14px">Line-up as proposed to FAPESP. It may change as confirmations arrive.</p>
+    <div class="comm" style="margin-top:clamp(44px,5.5vw,72px)">
+      <div><h3 class="sub-t" style="margin-top:0">Organizing committee</h3><ul><li>Eurípedes Constantino Miguel <span>USP, chair</span></li><li>Arthur Caye <span>USP</span></li><li>Aline Camargo Ramos <span>USP and CISM</span></li><li>Luis Augusto Rohde <span>UFRGS</span></li><li>Sintia Belangero <span>UNIFESP</span></li><li>Gisele Manfro <span>UFRGS</span></li><li>Lídia Gouveia <span>MIHER</span></li><li>Mauricio Scopel Hoffmann <span>UFSM</span></li></ul></div>
+      <div><h3 class="sub-t" style="margin-top:0">Scientific committee</h3><ul><li>Alicia Matijasevich <span>USP</span></li><li>Paulo Rossi Menezes <span>USP</span></li><li>Guilherme Polanczyk <span>USP</span></li><li>Zeina Mneimneh <span>Child Mind Institute</span></li><li>Marcos Santoro <span>UNIFESP</span></li><li>Sara Evans-Lacko <span>London School of Economics</span></li><li>Giovanni Salum <span>Child Mind Institute</span></li><li>Pedro Mario Pan <span>UNIFESP</span></li><li>Annika Sweetland <span>Columbia University</span></li></ul></div>
+    </div>
+  </div>
+</div></div></section>
+
+<style>
+.world{margin-top:clamp(72px,9vw,128px);color:#fff;background:radial-gradient(80% 90% at 85% 80%,#0D4653 0%,rgba(13,70,83,0) 70%),#05222A;scroll-margin-top:var(--top-h)}
+.world .frame{padding-block:clamp(64px,8vw,112px)}
+.world .k{font:600 15px/1.4 var(--sans);color:rgba(255,255,255,.7);margin-bottom:14px}
+.world .big{font:400 clamp(30px,3.8vw,54px)/1.1 var(--serif);letter-spacing:-.014em;max-width:18em;text-wrap:balance}
+.world canvas{display:block;width:100%;height:auto;aspect-ratio:175/66;margin-top:clamp(28px,4vw,48px)}
+.quota{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:20px var(--gap);margin-top:clamp(24px,3vw,40px)}
+.quota li{border-top:1px solid rgba(255,255,255,.28);padding-top:10px;font:500 14.5px/1.35 var(--sans);color:rgba(255,255,255,.75)}
+.quota b{display:block;font:700 clamp(26px,2.6vw,36px)/1 var(--sans);color:#fff;margin-bottom:8px;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.quota li:first-child b{color:#E9B65B}
+@media (max-width:900px){.quota{grid-template-columns:repeat(3,minmax(0,1fr))}}@media (max-width:480px){.quota{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.tbl{width:100%;border-collapse:collapse;font:400 16.5px/1.45 var(--serif)}
+.tbl td,.tbl th{text-align:left;padding:11px 0;border-top:1px solid var(--rule)}.tbl tr:last-child td{border-bottom:1px solid var(--rule)}
+.tbl th{font:600 13.5px/1.3 var(--sans);color:var(--ink-3);border-top:0;padding-top:0}
+.tbl td.num,.tbl th.num{text-align:right;font:600 16px/1.4 var(--sans);font-variant-numeric:tabular-nums;white-space:nowrap;padding-left:20px}
+.plain li{border-top:1px solid var(--rule);padding:11px 0;font-size:17px;line-height:1.5}.plain li:last-child{border-bottom:1px solid var(--rule)}
+.plain b{font:600 16.5px/1.4 var(--sans)}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px var(--gap)}
+.split p+p{margin-top:1em}
+@media (max-width:820px){.split{grid-template-columns:1fr}}
+</style>
+<div class="world" id="who">
+  <div class="frame">
+    <p class="k">Who comes</p>
+    <p class="big">About 100 places. 55 for people at institutions abroad, 45 for Brazil.</p>
+    <canvas id="map-cv" role="img" aria-label="World map with lines from each region to the State of São Paulo"></canvas>
+    <ul class="quota">
+      <li><b>45</b>Brazil, all five regions</li>
+      <li><b>15</b>Latin America</li>
+      <li><b>10 to 15</b>United States and Canada</li>
+      <li><b>10 to 15</b>Europe</li>
+      <li><b>10</b>Africa</li>
+      <li><b>5</b>Asia, Oceania and Middle East</li>
+    </ul>
+  </div>
+</div>
+<section class="sec" id="eligibility" style="padding-top:clamp(48px,6vw,80px)"><div class="frame"><div class="sec-in">
+  <h2 class="sec-t">Who can apply</h2>
+  <div class="sec-b">
+    <div class="split">
+      <div>
+        <ul class="plain"><li><b>Master's and PhD students</b></li><li><b>Postdoctoral researchers and early-career PhDs</b></li><li><b>Advanced undergraduates</b> with an outstanding record and research experience</li></ul>
+        <p style="margin-top:22px">We welcome backgrounds in psychiatry, psychology, neuroscience, epidemiology, genetics, biostatistics, data science, computing, public health, medicine, biology, social sciences, education and public policy.</p>
+        <p>Experience with data analysis, programming or cohorts helps but is not required. A strong question and the will to work in a team count for more. You must attend all ten days in person and work in English.</p>
+        <p>Diversity goals for country, region of Brazil, institution, gender and background apply among applicants who meet the academic bar. Waiting lists are separate for applicants from abroad and from Brazil.</p>
+      </div>
+      <div>
+        <table class="tbl">
+          <tr><th>How applications are scored</th><th class="num">Weight</th></tr>
+          <tr><td>One-page research proposal: quality, clarity, originality, feasibility</td><td class="num">30%</td></tr>
+          <tr><td>Academic merit and research record</td><td class="num">20%</td></tr>
+          <tr><td>Fit with the tracks and datasets</td><td class="num">15%</td></tr>
+          <tr><td>Potential for interdisciplinary and international collaboration</td><td class="num">10%</td></tr>
+          <tr><td>Methods preparation or potential in data analysis</td><td class="num">10%</td></tr>
+          <tr><td>Motivation and plans after the School</td><td class="num">10%</td></tr>
+          <tr><td>Recommendation letter</td><td class="num">5%</td></tr>
+        </table>
+        <p class="meta" style="margin-top:14px">At least two reviewers from the Scientific Committee read every application. The proposal does not need to be finished or technically sophisticated. It is also used to place you in a group.</p>
+      </div>
+    </div>
+  </div>
+</div></div></section>
+
+<section class="sec" id="funding"><div class="frame"><div class="sec-in">
+  <h2 class="sec-t">Funding and dates</h2>
+  <div class="sec-b">
+    <p class="stmt">FAPESP covers travel and living costs for selected participants.</p>
+    <div class="split">
+      <ul class="plain">
+        <li><b>Covered.</b> Airfare, ground transport and a daily allowance in the host city, for participants coming from other cities, states or countries.</li>
+        <li><b>Travel insurance.</b> Covered for participants coming from abroad.</li>
+        <li><b>Residents of the host city.</b> No travel or living support.</li>
+        <li><b>Current FAPESP fellows.</b> Use the Reserva Técnica of your fellowship for the daily allowance and travel.</li>
+        <li><b>Visas and access.</b> We send invitation letters and help with travel planning. Tell us about accessibility needs in the form.</li>
+      </ul>
+      <div>
+        <table class="tbl" id="dates">
+          <tr><th>Key dates</th><th class="num"></th></tr>
+          <tr><td>Applications open</td><td class="num" data-date="open"></td></tr>
+          <tr><td>Application deadline</td><td class="num" data-date="deadline"></td></tr>
+          <tr><td>Results sent to applicants</td><td class="num" data-date="results"></td></tr>
+          <tr><td>Remote preparatory module</td><td class="num" data-date="prep"></td></tr>
+          <tr><td>School</td><td class="num">5 to 15 Nov 2027</td></tr>
+        </table>
+        <p class="meta" id="dates-note" style="margin-top:14px">Application dates are provisional until confirmed by the Organizing Committee.</p>
+      </div>
+    </div>
+  </div>
+</div></div></section>
+
+<div class="band" id="venue">
+  <img src="saopaulo.jpg" width="1440" height="780" alt="">
+  <div class="frame"><p class="k">Venue</p><p class="big">State of São Paulo, Brazil.</p><p class="s">Home to the University of São Paulo and CISM. The host city, venue and lodging will be announced on this page.</p></div>
+</div>
+
+<style>
+form{margin-top:8px;display:grid;gap:clamp(34px,4vw,52px)}
+fieldset{border:0;border-top:1px solid var(--rule);padding:18px 0 0;margin:0;min-width:0}
+legend{font:700 19px/1.25 var(--sans);padding:0 14px 0 0;float:left;width:100%;margin-bottom:4px}
+legend+*{clear:both}
+.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 var(--gap)}.row.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.f{display:grid;gap:6px;margin-top:18px;align-content:start}.f label{font:600 15px/1.35 var(--sans)}
+.f small{font:400 13.5px/1.45 var(--sans);color:var(--ink-3)}
+input[type=text],input[type=email],input[type=month],select,textarea{width:100%;font:400 16px/1.4 var(--sans);color:var(--ink);background:var(--paper-2);border:1px solid var(--rule);border-radius:0;padding:12px 13px}
+input:focus,select:focus,textarea:focus{border-color:var(--ink)}
+textarea{min-height:120px;resize:vertical}input[type=file]{font:400 14px var(--sans);color:var(--ink);max-width:100%}
+.check{display:flex;gap:12px;align-items:flex-start;margin-top:14px;font-size:17px;line-height:1.45}.check input{margin-top:5px;flex:none;width:17px;height:17px;accent-color:var(--teal)}
+.req::after{content:" *";color:var(--amber)}
+.err{font:500 13.5px/1.4 var(--sans);color:var(--amber)}.invalid{border-color:var(--amber)!important}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.bar{display:flex;gap:16px 24px;align-items:center;flex-wrap:wrap}
+.btn{font:600 16px/1 var(--sans);background:var(--ink);color:var(--paper);border:1px solid var(--ink);padding:15px 22px;cursor:pointer;border-radius:0}
+.btn.ghost{background:none;color:var(--ink);border-color:var(--rule)}
+#status{border-top:2px solid var(--teal);padding-top:14px;display:none}#status.show{display:block}#status.bad{border-top-color:var(--amber)}
+#status h3{font-size:21px;margin-bottom:6px}#status pre{font:400 14px/1.55 var(--sans);white-space:pre-wrap;margin:10px 0 0;color:var(--ink-2)}
+.mode{font:500 14.5px/1.5 var(--sans);border-left:3px solid var(--amber);padding:4px 0 4px 14px;margin-top:20px;display:none;max-width:44em}.mode.show{display:block}
+@media (max-width:820px){.row,.row.three{grid-template-columns:1fr}}
+</style>
+<section class="sec" id="apply"><div class="frame"><div class="sec-in">
+  <h2 class="sec-t">Apply</h2>
+  <div class="sec-b">
+    <p class="stmt">Six short sections and five PDFs.</p>
+    <p class="lead">About 15 minutes if your documents are ready. Fields marked <span class="req"></span> are required. Text you type is kept as a draft in this browser until you submit. Files are not kept, so attach them last.</p>
+    <p class="mode" id="mode">Preview mode: this copy of the site is not connected to the application inbox yet. You can fill in and check the form, but nothing is sent or stored.</p>
+    <form id="appform" novalidate>
+      <div class="hp" aria-hidden="true"><label for="website">Leave this field empty</label><input type="text" id="website" name="website" tabindex="-1" autocomplete="off"></div>
+
+      <fieldset>
+        <legend>1. About you</legend>
+        <div class="row">
+          <div class="f"><label class="req" for="fullName">Full name</label><input type="text" id="fullName" name="fullName" required autocomplete="name"><small>As in your passport or ID.</small></div>
+          <div class="f"><label class="req" for="email">E-mail</label><input type="email" id="email" name="email" required autocomplete="email"></div>
+        </div>
+        <div class="row three">
+          <div class="f"><label class="req" for="nationality">Nationality</label><input type="text" id="nationality" name="nationality" required></div>
+          <div class="f"><label class="req" for="resCountry">Country of residence</label><input type="text" id="resCountry" name="resCountry" required autocomplete="country-name"></div>
+          <div class="f"><label class="req" for="resCity">City of residence</label><input type="text" id="resCity" name="resCity" required><small>Used to plan travel support.</small></div>
+        </div>
+        <div class="row">
+          <div class="f"><label class="req" for="institution">Institution</label><input type="text" id="institution" name="institution" required autocomplete="organization"></div>
+          <div class="f"><label class="req" for="instCountry">Country of your institution</label><input type="text" id="instCountry" name="instCountry" required><small>Decides whether you count as an applicant from Brazil or from abroad.</small></div>
+        </div>
+        <div class="row three">
+          <div class="f"><label class="req" for="stage">Career stage</label>
+            <select id="stage" name="stage" required><option value="">Choose one</option><option>Advanced undergraduate</option><option>Master's student</option><option>PhD student</option><option>Postdoctoral researcher</option><option>Early-career PhD</option></select></div>
+          <div class="f"><label class="req" for="dept">Program or department</label><input type="text" id="dept" name="dept" required></div>
+          <div class="f"><label class="req" for="degreeDate">Expected or actual degree date</label><input type="month" id="degreeDate" name="degreeDate" required><small>For your current or most recent degree.</small></div>
+        </div>
+        <div class="row">
+          <div class="f"><label class="req" for="field">Main field of training</label><input type="text" id="field" name="field" required placeholder="e.g. epidemiology, psychology, statistics"></div>
+          <div class="f"><label for="orcid">ORCID or profile link</label><input type="text" id="orcid" name="orcid" placeholder="0000-0000-0000-0000"></div>
+        </div>
+        <div class="row">
+          <div class="f"><label class="req" for="advisor">Advisor or supervisor</label><input type="text" id="advisor" name="advisor" required><small>Name and institution.</small></div>
+          <div class="f"><label class="req" for="fapesp">Do you hold a FAPESP fellowship?</label>
+            <select id="fapesp" name="fapesp" required><option value="">Choose one</option><option>No</option><option>Yes</option></select></div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>2. Your science</legend>
+        <div class="row">
+          <div class="f"><label class="req" for="track1">Primary track</label>
+            <select id="track1" name="track1" required><option value="">Choose one</option><option>Psychiatric epidemiology</option><option>Longitudinal and developmental modeling</option><option>Genetics and multi-omics</option><option>Neuroimaging</option><option>Predictive models and data science</option></select></div>
+          <div class="f"><label class="req" for="track2">Secondary track</label>
+            <select id="track2" name="track2" required><option value="">Choose one</option><option>Psychiatric epidemiology</option><option>Longitudinal and developmental modeling</option><option>Genetics and multi-omics</option><option>Neuroimaging</option><option>Predictive models and data science</option></select></div>
+        </div>
+        <div class="f"><label class="req" for="propTitle">Title of your one-page research proposal</label><input type="text" id="propTitle" name="propTitle" required maxlength="200"></div>
+        <div class="f"><label class="req" for="skills">Your experience with data analysis</label><textarea id="skills" name="skills" required maxlength="1200" style="min-height:90px"></textarea><small>Two or three sentences: software you use, kinds of data you have handled, methods you know. Beginners are welcome; this helps us balance the groups. Max 1,200 characters.</small></div>
+      </fieldset>
+
+      <fieldset>
+        <legend>3. Documents</legend>
+        <p style="margin:0;font-size:15px;color:var(--ink-2)">PDF only, up to 4 MB each, preferably in English.</p>
+        <div class="row">
+          <div class="f"><label class="req" for="fMotivation">Motivation letter</label><input type="file" id="fMotivation" name="fMotivation" accept="application/pdf,.pdf" required><small>Why this School matters for your research, your current project and institution, and your expected graduation or degree date.</small><span class="err"></span></div>
+          <div class="f"><label class="req" for="fProposal">Research proposal, one page</label><input type="file" id="fProposal" name="fProposal" accept="application/pdf,.pdf" required><small>Primary track, question, rationale, data or method of interest, and why it matters for young people's mental health.</small><span class="err"></span></div>
+        </div>
+        <div class="row">
+          <div class="f"><label class="req" for="fRecommendation">Recommendation letter</label><input type="file" id="fRecommendation" name="fRecommendation" accept="application/pdf,.pdf" required><small>Signed by your advisor, supervisor or a senior researcher.</small><span class="err"></span></div>
+          <div class="f"><label class="req" for="fTranscript">Academic transcript</label><input type="file" id="fTranscript" name="fTranscript" accept="application/pdf,.pdf" required><small>Up to date. Postdocs and early-career PhDs may send an equivalent record, such as the PhD diploma.</small><span class="err"></span></div>
+        </div>
+        <div class="f"><label class="req" for="fCV">CV</label><input type="file" id="fCV" name="fCV" accept="application/pdf,.pdf" required><small>At institutions in Brazil: Súmula Curricular FAPESP. Elsewhere: CV of up to 5 pages with relevant work and publications.</small><span class="err"></span></div>
+      </fieldset>
+
+      <fieldset>
+        <legend>4. Travel and access</legend>
+        <div class="row three">
+          <div class="f"><label class="req" for="support">Do you need travel and living support?</label>
+            <select id="support" name="support" required><option value="">Choose one</option><option>Yes</option><option>No, I have other funding</option></select></div>
+          <div class="f"><label for="departure">City or airport you would travel from</label><input type="text" id="departure" name="departure"></div>
+          <div class="f"><label class="req" for="visa">Will you need a visa to enter Brazil?</label>
+            <select id="visa" name="visa" required><option value="">Choose one</option><option>No</option><option>Yes</option><option>Not sure</option></select></div>
+        </div>
+        <div class="f"><label for="access">Accessibility or other needs</label><textarea id="access" name="access" maxlength="800" style="min-height:70px"></textarea><small>Optional. Mobility, hearing, vision, diet, childcare, anything that helps us plan.</small></div>
+      </fieldset>
+
+      <fieldset>
+        <legend>5. Optional self-description</legend>
+        <p style="margin:0;font-size:15px;color:var(--ink-2);max-width:70ch">Voluntary. Used only in aggregate to check that the class is diverse, kept apart from the reviewers' scoring sheet and treated as confidential. Leaving this blank does not affect your application.</p>
+        <div class="row">
+          <div class="f"><label for="gender">Gender</label><input type="text" id="gender" name="gender" placeholder="In your own words"></div>
+          <div class="f"><label for="selfdesc">Anything else you want the committee to know about your background</label><input type="text" id="selfdesc" name="selfdesc" maxlength="300"></div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>6. Declarations</legend>
+        <label class="check"><input type="checkbox" id="dAvail" name="dAvail" required><span class="req">I can attend the whole School in person, from 5 to 15 November 2027, and take part in group work, labs and the final presentation.</span></label>
+        <label class="check"><input type="checkbox" id="dEnglish" name="dEnglish" required><span class="req">I can work and present in English.</span></label>
+        <label class="check"><input type="checkbox" id="dTrue" name="dTrue" required><span class="req">The information and documents I am sending are true and my own.</span></label>
+        <label class="check"><input type="checkbox" id="dData" name="dData" required><span class="req">I agree that the organizers store and use these data to select participants, organize the School and report to FAPESP.</span></label>
+      </fieldset>
+
+      <div class="bar">
+        <button class="btn" type="submit" id="send">Submit application</button>
+        <button class="btn ghost" type="button" id="clear">Clear my draft</button>
+        <span class="err" id="formerr" role="alert"></span>
+      </div>
+      <div id="status" role="status" aria-live="polite"><h3 id="st-h"></h3><div id="st-p"></div><pre id="st-pre"></pre></div>
+    </form>
+  </div>
+</div></div></section>
+
+<style>
+.qa{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 var(--gap)}
+.qa>div{border-top:1px solid var(--rule);padding:16px 0 22px}.qa h3{font:600 18px/1.3 var(--sans);margin-bottom:6px}.qa p{font-size:16.5px;line-height:1.5;color:var(--ink-2)}
+@media (max-width:760px){.qa{grid-template-columns:1fr}}
+footer{margin-top:clamp(72px,9vw,128px);border-top:2px solid var(--rule-ink)}
+footer .frame{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,3fr) minmax(0,3fr);gap:30px var(--gap);padding-block:26px 64px;font:400 14.5px/1.55 var(--sans);color:var(--ink-2)}
+footer b{display:block;font:700 16px/1.3 var(--sans);color:var(--ink);margin-bottom:6px}
+.foot-logos{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:16px}
+.foot-logos span{display:block;background:#fff;padding:10px 14px;line-height:0}
+.foot-logos img{width:auto}.foot-logos .fmusp img{height:46px}.foot-logos .cism img{height:34px}.foot-logos .fapesp img{height:22px}
+@media (max-width:820px){footer .frame{grid-template-columns:1fr}}
+</style>
+<section class="sec" id="faq"><div class="frame"><div class="sec-in">
+  <h2 class="sec-t">FAQ</h2>
+  <div class="sec-b"><div class="qa">
+    <div><h3>Is there a fee?</h3><p>No. The School is free, and FAPESP funds travel and living costs for selected participants under the rules above.</p></div>
+    <div><h3>Where exactly will it be held?</h3><p>In the State of São Paulo, Brazil. The host city, venue and lodging will be announced on this page.</p></div>
+    <div><h3>Do I need to know R or Python?</h3><p>No. Some experience helps, and the remote preparatory module covers the basics before you arrive.</p></div>
+    <div><h3>Can I attend part of the School?</h3><p>No. Groups are fixed for ten days, so full attendance is a condition of acceptance.</p></div>
+    <div><h3>Will I present my own work?</h3><p>Yes. You pitch your one-page proposal to your group on day one and show it in the poster galleries.</p></div>
+    <div><h3>What data will I have access to?</h3><p>Anonymized teaching versions of BHRC and related datasets, inside the School's secure workspace and under its data governance rules.</p></div>
+    <div><h3>Who owns the group project afterwards?</h3><p>Your group does, under authorship and data rules agreed on day one. CISM supports projects that continue into papers, preregistrations or grant applications.</p></div>
+    <div><h3>I need a visa. Will you help?</h3><p>Yes. Accepted participants receive an invitation letter and guidance. Results come out at least four months before the School to leave time for this.</p></div>
+  </div></div>
+</div></div></section>
+</main>
+
+<footer id="contact">
+  <div class="frame">
+    <div><b>ESPCA-CYPMH</b>São Paulo School of Advanced Science on Children and Young People Mental Health: Advanced Data Analysis for Applied Research
+      <div class="foot-logos"><span class="fmusp"><img src="logo-fmusp.png" alt="Faculdade de Medicina da Universidade de São Paulo"></span><span class="cism"><img src="logo-cism.png" alt="CISM, Centro de Pesquisa e Inovação em Saúde Mental"></span><span class="fapesp"><img src="logo-fapesp.png" alt="FAPESP"></span></div>
+    </div>
+    <div><b>Contact</b><span id="contact-line">The School's contact address will be posted here when applications open.</span></div>
+    <div><b>Host and funding</b>CISM, Institute of Psychiatry, University of São Paulo Medical School. Organized with the Child Mind Institute and UniMAX. Supported by FAPESP, the São Paulo Research Foundation, through the São Paulo School of Advanced Science program, and by the Stavros Niarchos Foundation.</div>
+  </div>
+</footer>
+
+<script>
+/* ---------- Settings the organizers edit ---------- */
+var CONFIG = {
+  endpoint: "",              // URL of the application inbox (Google Apps Script web app). Empty = preview mode.
+  contactEmail: "",          // e.g. "school@..." shown in the footer
+  dates: {                   // provisional until the committee confirms; set provisional:false then
+    open: "1 Mar 2027", deadline: "31 May 2027", results: "by 5 Jul 2027", prep: "Sep to Oct 2027", provisional: true
+  },
+  maxFileMB: 4
+};
+
+/* ---------- Dates and contact ---------- */
+(function(){
+  document.querySelectorAll("[data-date]").forEach(function(td){ td.textContent = CONFIG.dates[td.getAttribute("data-date")] || "To be announced"; });
+  if(!CONFIG.dates.provisional){ var n=document.getElementById("dates-note"); if(n) n.textContent="All times are end of day, Brasília time (UTC-3)."; }
+  if(CONFIG.contactEmail){
+    var c=document.getElementById("contact-line"); c.textContent="";
+    var a=document.createElement("a"); a.href="mailto:"+CONFIG.contactEmail; a.textContent=CONFIG.contactEmail; c.appendChild(a);
+  }
+  if(!CONFIG.endpoint) document.getElementById("mode").classList.add("show");
+})();
+
+
+/* ---------- Header turns solid after the hero ---------- */
+(function(){ var t=document.getElementById("topbar"), h=document.querySelector(".hero"); function f(){ t.classList.toggle("solid", window.scrollY > h.offsetHeight-80); } f(); window.addEventListener("scroll",f,{passive:true}); })();
+
+/* ---------- Hero: trajectories that twist like a helix and gather into a brain ---------- */
+(function(){
+  var cv=document.getElementById("hero-cv"); if(!cv||!cv.getContext) return;
+  var ctx=cv.getContext("2d"), hero=cv.parentNode, still=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var seed=2027; function rnd(){ seed=(seed*1664525+1013904223)%4294967296; return seed/4294967296; }
+  function ss(a,b,x){ x=Math.max(0,Math.min(1,(x-a)/(b-a))); return x*x*(3-2*x); }
+  var N=13, HA=5, HB=6, TB=.6;
+  var UP=[[8,34],[10,23],[17,13],[27,7],[39,3],[52,2],[64,5],[75,10],[84,18],[90,28],[91,38]];
+  var LO=[[8,34],[12,44],[18,48],[24,47],[27,54],[34,60],[44,62],[55,60],[62,57],[63,65],[71,69],[80,66],[84,58],[87,46],[91,38]];
+  var OUT=UP.concat(LO.slice(0,-1).reverse());
+  var SUL=[[[52,2],[47,16],[50,28],[46,38]],[[24,47],[36,42],[46,38],[60,36],[72,33]],[[63,65],[60,73],[58,79]]];
+  function env(P,x){ for(var i=1;i<P.length;i++) if(x<=P[i][0]){ var a=P[i-1],b=P[i],k=(x-a[0])/((b[0]-a[0])||1); return a[1]+(b[1]-a[1])*k; } return P[P.length-1][1]; }
+  var LN=[]; for(var i=0;i<N;i++) LN.push({k:[0,1,2,3,4,5,2,1,4,0,3,1,2][i],ph:rnd()*6.28,c:.25+rnd()*.25,m:.8+rnd()*.5,amber:i===3||i===9});
+  var BG=[]; for(var j=0;j<150;j++) BG.push({x:rnd(),y:rnd(),r:.4+rnd()*.9,a:.12+rnd()*.3,sp:.4+rnd()*1.2,ph:rnd()*6.28});
+  var TW=[]; for(var q=0;q<600;q++) TW.push({sp:.6+rnd()*1.4,ph:rnd()*6.28,amber:rnd()<.1,big:rnd()<.25});
+  var W,H,dpr,L,R,top0,bot,bx,by,bw,bh,t0=null,prog=still?1:0;
+  function bX(x){ return bx+x/100*bw; } function bY(y){ return by+y/80*bh; }
+  function span(x){ var u=env(UP,x), l=env(LO,x), m=(u+l)/2, h=Math.max(4,(l-u)/2); return [m-h,m+h]; }
+  function dev(l,t){ var f=1-ss(.4,.56,t); switch(l.k){ case 1: return f*1.2*l.m*ss(.1,.4,t); case 2: return f*1.6*l.m*Math.exp(-Math.pow((t-l.c)/.1,2)); case 3: return f*.8*l.m*Math.sin(t*14+l.ph)*t*2; case 4: return f*1.2*l.m*ss(.3,.5,t); case 5: return -f*.8*l.m*ss(.15,.4,t); default: return f*.15*Math.sin(t*8+l.ph); } }
+  function P(i,t){ if(t<=TB){ var s0=span(8), k=ss(TB*.72,TB,t), lane=top0+(bot-top0)*(i+.5)/N, tip=bY(s0[0]+(s0[1]-s0[0])*(i+.5)/N), sp=(bot-top0)/N, y=lane+(tip-lane)*k-dev(LN[i],t)*sp*1.15;
+      if(i===HA||i===HB){ var win=ss(.12,.18,t)*(1-ss(.36,.42,t)); y+=(i===HA?1:-1)*win*sp*1.25*Math.sin((t-.12)/.06*6.2832)+(i===HA?-.5:.5)*win*sp; }
+      return [L+(bX(8)-L)*(t/TB), y]; }
+    var u=(t-TB)/(1-TB), x=8+u*83, s=span(x); return [bX(x), bY(s[0]+(s[1]-s[0])*(i+.5)/N+1.1*Math.sin(u*24+i*1.3)*ss(0,.12,u)*(1-ss(.9,1,u)))]; }
+  function size(){ dpr=Math.min(2,window.devicePixelRatio||1); W=hero.clientWidth; H=hero.clientHeight; cv.width=W*dpr; cv.height=H*dpr;
+    var gut=Math.max(20,Math.min(64,W*.045)), wide=W>=760; L=Math.max(gut,(W-1280)/2+gut); R=W-L;
+    bw=wide?(R-L)*.4:Math.min(W*.5,240); bh=bw*.8; bx=R-bw*.95; by=wide?Math.max(96,68+(H-230-68-bh)/2):H-30-bh;
+    if(wide){ bot=H-46; top0=H-190; } else { var c=bY(36); top0=c-52; bot=c+52; } }
+  function draw(time){ ctx.setTransform(dpr,0,0,dpr,0,0); ctx.clearRect(0,0,W,H); var tw=still?0:time/1000, S=220, upto=prog, i, s, p;
+    BG.forEach(function(g){ ctx.fillStyle="rgba(255,255,255,"+(g.a*(.65+.35*Math.sin(tw*g.sp+g.ph))).toFixed(3)+")"; ctx.beginPath(); ctx.arc(g.x*W,g.y*H,g.r,0,6.29); ctx.fill(); });
+    ctx.lineWidth=1;
+    for(i=0;i<N;i++){ ctx.beginPath(); for(s=0;s<=S*upto;s++){ p=P(i,s/S); if(s===0) ctx.moveTo(p[0],p[1]); else ctx.lineTo(p[0],p[1]); } ctx.strokeStyle=LN[i].amber?"rgba(233,182,91,.5)":"rgba(190,230,238,.3)"; ctx.stroke(); }
+    ctx.strokeStyle="rgba(190,230,238,.16)"; for(var h=0;h<=60;h++){ var th=.13+h/60*.28; if(th>upto) break; var pa=P(HA,th), pb=P(HB,th); if(Math.abs(pa[1]-pb[1])>7){ ctx.beginPath(); ctx.moveTo(pa[0],pa[1]); ctx.lineTo(pb[0],pb[1]); ctx.stroke(); } }
+    var bk=ss(TB,1,upto);
+    if(bk>0){ var n=Math.round(OUT.length*bk); ctx.strokeStyle="rgba(190,230,238,.42)"; ctx.beginPath(); for(i=0;i<=n;i++){ var o=OUT[i%OUT.length]; if(i===0) ctx.moveTo(bX(o[0]),bY(o[1])); else ctx.lineTo(bX(o[0]),bY(o[1])); } ctx.stroke();
+      if(bk>=1){ ctx.strokeStyle="rgba(190,230,238,.3)"; SUL.forEach(function(l){ ctx.beginPath(); l.forEach(function(o,k){ if(k===0) ctx.moveTo(bX(o[0]),bY(o[1])); else ctx.lineTo(bX(o[0]),bY(o[1])); }); ctx.stroke(); }); } }
+    var q=0; function star(x,y,force){ var o=TW[q++%TW.length], k=.7+.3*Math.sin(tw*o.sp+o.ph), big=force||o.big; ctx.fillStyle=o.amber?"rgba(233,182,91,"+k+")":"rgba(255,255,255,"+k+")"; ctx.shadowColor=o.amber?"#E9B65B":"#BEE6EE"; ctx.shadowBlur=big?8:3; ctx.beginPath(); ctx.arc(x,y,big?2.1:1.3,0,6.29); ctx.fill(); }
+    for(i=0;i<N;i++){ for(var w=0;w<=8;w++){ var ta=w/8*TB*.92; if(ta<=upto){ p=P(i,ta); star(p[0],p[1]); } else q++; }
+      for(var v=1;v<8;v++){ if((v+i)%2) continue; var tb=TB+(1-TB)*v/8; if(tb<=upto){ p=P(i,tb); star(p[0],p[1]); } else q++; } }
+    if(bk>0){ var n2=Math.round(OUT.length*bk); for(i=0;i<n2;i++) star(bX(OUT[i][0]),bY(OUT[i][1]),true); if(bk>=1) SUL.forEach(function(l){ l.forEach(function(o){ star(bX(o[0]),bY(o[1]),false); }); }); }
+    ctx.shadowBlur=0; }
+  function tick(ts){ if(t0===null) t0=ts; var pr=Math.min(1,(ts-t0)/4600); prog=1-Math.pow(1-pr,2); if(window.scrollY<H) draw(ts); requestAnimationFrame(tick); }
+  size(); draw(0); if(!still) requestAnimationFrame(tick);
+  window.addEventListener("resize",function(){ size(); draw(0); });
+})();
+
+/* ---------- World map: where the class comes from ---------- */
+(function(){
+  var cv=document.getElementById("map-cv"); if(!cv||!cv.getContext) return;
+  var ROWS=["......................oo.ooooo.o..oo...oooooooo..........oooooooooooooooo.....................................oo.......oo..oooooooooooooooooooooooooo.....ooooo................","...oooooooooo......oo.....oooooooo.oooo...ooooooooo......oooooooooooooooo......................ooooo..................oooooooooooooooooooooooooooooooooooooooooooooo...........","..ooooooooooooooooooooooooo...ooo..o.ooo.ooo..o.oooo......oooooooooo........................ooooooooooooo..o..ooooooooooo.ooooooooooooooooooooooooooooooooooooooooooooooooooooo",".oooooooooooooooooooooooooooooooooooooooo......ooo.oo.....oooooooo.......o.oo..............ooooooooooo...oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo","....oooooooooooooooooooooooooooooooooooo.ooo....oooo.......ooooo.........ooo.............oooooo.oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo.","..oooooooooooooooooooooooooooooooooooo......oooo............ooo........................oooooo..ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo.ooooo...",".ooooooo.o...oooooooooooooooooooooooo.........oooo.....................................ooooooo..o..ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo...oo........","......o..........ooooooooooooooooooooo........ooooooo.............................o.......ooo....oooooooooooooooooooooooooooooooooooooooooooooooooooooooooo........ooo.........","....o.............ooooooooooooooooooooooo.....oooooooo............................o......ooo...oooooooooooooooooooooooooooooooooooooooooooooooooooooooooo.........oooo.........","..................ooooooooooooooooooooooooo..ooooooooooo........................o..o.....oo.ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo.o.......ooo..........",".....................ooooooooooooooooooooooo.oooooooooooo.......................o.ooo..ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo.......o...........","....................ooooooooooooooooooooooooooooooo.....o............................oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo.o..................","......................oooooooooooooooooooooooooooooo...ooo........................oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo.o...................",".......................oooooooooooooooooooooooooooooo.o.............................oooooooooooooooo.o.oooooo..oooooooooooooooooooooooooooooooooooooooooo......................","......................oooooooooooooooooooooooooooo.o................................ooooooo.ooooooo.....oooo..oooooooooooooooooooooooooooooooooooooooooo...oo..................","......................oooooooooooooooooooooooooooo..............................oooooo....oo..oooo...o...oooo..ooooooooooooooooooooooooooooooooooooooo....o....................","......................ooooooooooooooooooooooooo.................................ooooo.......o.ooo.ooooooooooo..ooooooooooooooooooooooooooooooooo.ooo......o....................",".......................ooooooooooooooooooooooo..................................oooo.......oo..oo.ooooooooooo..ooooooooooooooooooooooooooooooooo...oo.....o....................","........................ooooooooooooooooooooooo......................................ooooo.............oooooooooooooooooooooooooooooooooooooooooo...o...ooo....................",".........................ooooooooooooooooooooo...................................ooooooooo............ooooooooooooooooooooooooooooooooooooooooooo.....ooo......................","..........................oooooooooooooooooo....................................oooooooooooo..ooo.....ooooooooooooooooooooooooooooooooooooooooooo..............................","............................oooooooooooo...o....................................ooooooooooooooooooooooooooooo.ooooooooooooooooooooooooooooooooooo..............................","...........................o.ooooooo.......o..................................ooooooooooooooooooooooooooooooo.ooooooooooooooooooooooooooooooooooo..............................","............................o.oooooo.........................................ooooooooooooooooooooooooo.ooooooo...ooooooooooooooooooooooooooooooo...............................",".............................o.ooooo.........................................ooooooooooooooooooooooooo..ooooooooo.....ooooooooooooooooooooooooo................................","................................oooo......o.oo..............................ooooooooooooooooooooooooooo.oooooooooo.....oooooooooooooooooooooo..................................","................................oooo...oo.....o.............................ooooooooooooooooooooooooooo..oooooooo........ooooooo...ooooooo.o...................................",".................................ooooooo...........o........................oooooooooooooooooooooooooooo.oooooooo........ooooo......oooooo.......o.............................","....................................oooo.o..................................oooooooooooooooooooooooooooo..ooooo..........oooo........oooooo.....o..............................",".......................................oooo.................................ooooooooooooooooooooooooooooo.ooo.............ooo.........ooooo......o.............................",".........................................oo.....oo..........................oooooooooooooooooooooooooooooo................oo............ooo....................................","..........................................o....oooooo........................ooooooooooooooooooooooooooooooooo.............o.............o.....................................",".............................................oooooooooo.......................oooooooooooooooooooooooooooooooo..............o.........o...........oo...........................","..............................................oooooooooo.......................oooooo..oooooooooooooooooooooo..........................o.......................................","..............................................ooooooBBBoooo..............................ooooooooooooooooooo.........................o.o.....oo................................",".............................................ooooooooBBooBB..............................oooooooooooooooooo...........................o.o...ooo................................","............................................oooooBBBBBBBBBB..............................ooooooooooooooooo............................oo...oooo.o...o..........................","............................................ooooooBBBBBBBBBBBB...........................oooooooooooooooo..............................oo...ooo.o......o.o.....................","............................................ooooooBBBBBBBBBBBBBBB.........................oooooooooooooo................................o.......oo......ooooo..................","............................................ooooBBBBBBBBBBBBBBBBBBB........................ooooooooooooo.................................o................oooo.o...............",".............................................oooBBBBBBBBBBBBBBBBBBB........................ooooooooooooo....................................oo...........ooo.oo................",".............................................oooBBBoBBBBBBBBBBBBBBB........................ooooooooooooo........................................o.o...........oo...............","..............................................ooooooBBBBBBBBBBBBBB.........................oooooooooooooo..............................................oo..o...................","..............................................ooooooooBBBBBBBBBBB..........................oooooooooooooo...oo.......................................ooo...o...................","...............................................oooooooBBBBBBBBBBB.........................ooooooooooooooo..oo......................................oooooo..oo..................",".................................................oooooooBBBBBBBBB.........................ooooooooooooo....oo.....................................oooooooooooo...............o.",".................................................oooooooBBBBBBBB...........................ooooooooooo.....oo...................................ooooooooooooooo................",".................................................oooooooBBBBBBBB............................oooooooooo....ooo.................................ooooooooooooooooo........o.......",".................................................ooooooooBBBB...............................oooooooooo....oo.................................ooooooooooooooooooo...............",".................................................oooooooooBB................................ooooooooo........................................oooooooooooooooooooo..............",".................................................ooooooooBBB................................ooooooooo.........................................ooooooooooooooooooo..............",".................................................oooooooBBB..................................ooooooo..........................................ooooooooooooooooooo..............",".................................................oooooooooB...................................ooooo...........................................ooooooo..oooooooooo..............",".................................................ooooooooo....................................oo..............................................oo........oooooooo...............","................................................oooooooo..................................................................................................oooooo...........o...","................................................oooooooo...................................................................................................ooo..............oo.","................................................ooooo.......................................................................................................................o..","...............................................ooooo.........................................................................................................oo...........oo...","................................................oooo.....................................................................................................................oo....","...............................................oooo.....................................................................................................................oo.....","...............................................ooooo...........................................................................................................................","...............................................ooo.............................................................................................................................","...............................................ooo.............................................................................................................................","................................................ooo............................................................................................................................","..............................................................................................................................................................................."];
+  var ctx=cv.getContext("2d"), nC=ROWS[0].length, nR=ROWS.length;
+  var SP={lon:-48.5,lat:-22.3};
+  var FROM=[{lon:-99,lat:39,n:"10 to 15"},{lon:11,lat:49,n:"10 to 15"},{lon:21,lat:1,n:"10"},{lon:103,lat:27,n:"5"},{lon:-74,lat:4,n:"15"}];
+  function draw(){ var dpr=Math.min(2,window.devicePixelRatio||1), W=cv.clientWidth, H=W*66/175; cv.width=W*dpr; cv.height=H*dpr; ctx.setTransform(dpr,0,0,dpr,0,0); ctx.clearRect(0,0,W,H);
+    var cw=W/nC, ch=H/nR, r=Math.max(.9,Math.min(cw,ch)*.3);
+    function X(lon){ return ((lon+168)/2+.5)*cw; } function Y(lat){ return ((72-lat)/2+.5)*ch; }
+    for(var j=0;j<nR;j++) for(var i=0;i<nC;i++){ var c=ROWS[j].charAt(i); if(c===".") continue; ctx.fillStyle=c==="B"?"rgba(140,207,221,.95)":"rgba(255,255,255,.2)"; ctx.beginPath(); ctx.arc((i+.5)*cw,(j+.5)*ch,c==="B"?r*1.15:r,0,6.29); ctx.fill(); }
+    var sx=X(SP.lon), sy=Y(SP.lat);
+    ctx.lineWidth=1.2; FROM.forEach(function(f){ var x=X(f.lon), y=Y(f.lat), mx=(x+sx)/2, my=Math.min(y,sy)-Math.abs(x-sx)*.22-12;
+      var g=ctx.createLinearGradient(x,y,sx,sy); g.addColorStop(0,"rgba(140,207,221,.25)"); g.addColorStop(1,"rgba(233,182,91,.95)"); ctx.strokeStyle=g;
+      ctx.beginPath(); ctx.moveTo(x,y); ctx.quadraticCurveTo(mx,my,sx,sy); ctx.stroke();
+      ctx.fillStyle="#fff"; ctx.beginPath(); ctx.arc(x,y,2.6,0,6.29); ctx.fill();
+      if(W>=640){ ctx.font="600 14px 'Schibsted Grotesk', Arial, sans-serif"; ctx.textAlign="center"; ctx.fillText(f.n,x,y-10); } });
+    ctx.strokeStyle="rgba(233,182,91,.5)"; ctx.beginPath(); ctx.arc(sx,sy,11,0,6.29); ctx.stroke(); ctx.strokeStyle="rgba(233,182,91,.25)"; ctx.beginPath(); ctx.arc(sx,sy,19,0,6.29); ctx.stroke();
+    ctx.fillStyle="#E9B65B"; ctx.shadowColor="#E9B65B"; ctx.shadowBlur=14; ctx.beginPath(); ctx.arc(sx,sy,4.5,0,6.29); ctx.fill(); ctx.shadowBlur=0;
+    if(W>=640){ ctx.font="600 14px 'Schibsted Grotesk', Arial, sans-serif"; ctx.textAlign="left"; ctx.fillStyle="#E9B65B"; ctx.fillText("State of São Paulo",sx+26,sy+5); } }
+  draw(); window.addEventListener("resize",draw);
+})();
+
+/* ---------- Application form ---------- */
+(function(){
+  var form=document.getElementById("appform"), KEY="espca-cypmh-draft";
+  var fileIds=["fMotivation","fProposal","fRecommendation","fTranscript","fCV"];
+  var statusBox=document.getElementById("status"), stH=document.getElementById("st-h"), stP=document.getElementById("st-p"), stPre=document.getElementById("st-pre"), formErr=document.getElementById("formerr"), btn=document.getElementById("send");
+
+  function textFields(){ return Array.prototype.filter.call(form.elements,function(el){ return el.name && el.type!=="file" && el.name!=="website" && el.tagName!=="BUTTON"; }); }
+  function saveDraft(){ try{ var d={}; textFields().forEach(function(el){ d[el.name]= el.type==="checkbox" ? el.checked : el.value; }); localStorage.setItem(KEY,JSON.stringify(d)); }catch(e){} }
+  function loadDraft(){ try{ var d=JSON.parse(localStorage.getItem(KEY)||"null"); if(!d) return; textFields().forEach(function(el){ if(!(el.name in d)) return; if(el.type==="checkbox") el.checked=!!d[el.name]; else el.value=d[el.name]; }); }catch(e){} }
+  loadDraft(); form.addEventListener("input",saveDraft); form.addEventListener("change",saveDraft);
+  document.getElementById("clear").addEventListener("click",function(){ form.reset(); try{ localStorage.removeItem(KEY); }catch(e){} show(false,"Draft cleared","The form is empty again.",""); });
+
+  function show(bad,h,p,pre){ statusBox.classList.add("show"); statusBox.classList.toggle("bad",!!bad); stH.textContent=h; stP.textContent=p; stPre.textContent=pre||""; }
+  function fileError(input){
+    var f=input.files&&input.files[0]; if(!f) return "Attach this PDF.";
+    var isPdf=f.type==="application/pdf"||/\.pdf$/i.test(f.name); if(!isPdf) return "This file is not a PDF. Export it as PDF and attach it again.";
+    if(f.size>CONFIG.maxFileMB*1048576) return "This file is "+(f.size/1048576).toFixed(1)+" MB. The limit is "+CONFIG.maxFileMB+" MB. Compress it and attach it again.";
+    return "";
+  }
+  function validate(){
+    var first=null, n=0;
+    Array.prototype.forEach.call(form.elements,function(el){
+      if(!el.name||el.name==="website"||el.tagName==="BUTTON") return;
+      var bad=false;
+      if(el.type==="file"){ var msg=fileError(el); var e=el.parentNode.querySelector(".err"); if(e) e.textContent=msg; bad=!!msg; }
+      else if(el.type==="checkbox"){ bad=el.required&&!el.checked; }
+      else { bad=!el.checkValidity(); }
+      el.classList.toggle("invalid",bad); if(bad){ n++; if(!first) first=el; }
+    });
+    var t1=form.track1, t2=form.track2;
+    if(t1.value&&t1.value===t2.value){ t2.classList.add("invalid"); n++; if(!first) first=t2; formErr.textContent="Choose a secondary track different from the primary one."; }
+    else formErr.textContent = n ? n+" field"+(n>1?"s need":" needs")+" attention. The first one is highlighted." : "";
+    if(first){ first.focus(); if(first.scrollIntoView) first.scrollIntoView({block:"center"}); }
+    return n===0;
+  }
+  function readB64(file){ return new Promise(function(res,rej){ var r=new FileReader(); r.onload=function(){ res(String(r.result).split(",")[1]); }; r.onerror=function(){ rej(new Error("Could not read "+file.name)); }; r.readAsDataURL(file); }); }
+
+  form.addEventListener("submit",function(ev){
+    ev.preventDefault();
+    if(form.website.value) return;              /* spam trap */
+    if(!validate()) return;
+    var data={}; textFields().forEach(function(el){ data[el.name]= el.type==="checkbox" ? el.checked : el.value.trim(); });
+    data.group = /^\s*(brazil|brasil)\s*$/i.test(data.instCountry) ? "Brazil" : "International";
+    data.submittedAt=new Date().toISOString();
+    var files=fileIds.map(function(id){ return {field:id,file:form[id].files[0]}; });
+
+    if(!CONFIG.endpoint){
+      var lines=["Name: "+data.fullName,"E-mail: "+data.email,"Institution: "+data.institution+" ("+data.instCountry+")","Applicant pool: "+data.group,"Career stage: "+data.stage,"Tracks: "+data.track1+" / "+data.track2,"Proposal: "+data.propTitle,"Files: "+files.map(function(f){ return f.file.name+" ("+(f.file.size/1048576).toFixed(1)+" MB)"; }).join(", ")];
+      show(true,"Nothing was sent","The form is complete and valid, but this copy of the site is in preview mode and is not connected to the application inbox. This is what would be submitted:",lines.join("\n"));
+      return;
+    }
+    btn.disabled=true; btn.textContent="Sending…"; show(false,"Sending your application","Uploading your documents. Keep this page open.","");
+    Promise.all(files.map(function(f){ return readB64(f.file).then(function(b){ return {field:f.field,name:f.file.name,type:"application/pdf",data:b}; }); }))
+    .then(function(enc){
+      return fetch(CONFIG.endpoint,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify({fields:data,files:enc})});
+    })
+    .then(function(r){ return r.json(); })
+    .then(function(j){
+      if(!j||!j.ok) throw new Error((j&&j.error)||"The server did not confirm the application.");
+      try{ localStorage.removeItem(KEY); }catch(e){}
+      form.reset();
+      show(false,"Application received","Your reference is "+j.id+". Keep it. A confirmation was sent to "+data.email+". If it does not arrive within a day, write to us with this reference.","");
+    })
+    .catch(function(e){
+      show(true,"Your application was not sent",(e&&e.message?e.message+" ":"")+"Your text is still saved in this browser. Check your connection and submit again. If it keeps failing, contact the organizers.","");
+    })
+    .then(function(){ btn.disabled=false; btn.textContent="Submit application"; });
+  });
+})();
+
+</script>
+</body>
+</html>
